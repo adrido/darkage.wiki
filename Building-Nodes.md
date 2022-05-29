@@ -1,5 +1,5 @@
 
-### Adobe: 
+### Adobe
 Sand and Clay mixture with Straw to build houses or walls.
 Used from historical times, one of the first bricks 
 invented. I have to improve this texture, it is ugly :P
@@ -9,14 +9,14 @@ invented. I have to improve this texture, it is ugly :P
      [Clay Lump] [Straw]
 
 
-### Basalt:
+### Basalt
 A darken version of the default Stone
   
      COOKING
      [Basalt Rubble]
 
 
-### Basalt Rubble:
+### Basalt Rubble
 A darken version of the default Cobble.
   
      CRAFT -> 4
@@ -24,17 +24,17 @@ A darken version of the default Cobble.
      [Coal Lump] [Coal Lump]
 
 
-### Chalk:
+### Chalk
 A soft, white and porous sedimentary rock. It becomes
 Chalk Powder when dug. Can't be craft, only found as stratum.
 
 
-### Chalk Powder:
+### Chalk Powder
 Pile of chalk from digging Chalk stones. Can
 be used to prepare plaster. See Cobblestone with Plaster.
 
 
-### Cobblestone with Plaster:
+### Cobblestone with Plaster
 Cobbles where has been applied a
 layer of white plaster.
 When dug it lost the plaster layer!
@@ -44,7 +44,7 @@ When dug it lost the plaster layer!
      [Cobblestone] [Chalk Powder]
 
 
-### Dark Dirt: 
+### Dark Dirt
 A darken version of the Dirt where the grass doesn't
 grown, perfect for create a path in a forest. I was using
 Gravel, but the noise walking was annoying to me (like
@@ -56,7 +56,7 @@ created this node.
      [Gravel] [Gravel]
 
 
-### Desert Iron Ore:
+### Desert Iron Ore
 I know that others MODs add ores to the 
 Desert Stones, mine also does it, but just Iron, I supposed
 the red color is because of the iron, so it goes with more
@@ -66,7 +66,7 @@ another MOD that does the same or just comment the lines that
 does it.
 
 
-### Dry Leaves:
+### Dry Leaves
 Just a cube of Leaves toasted :P Well I found the
 Leaves are not useful so I thought to turn them into Straw, ok
 it is not the same, but well, why not? Just dry them in a
@@ -76,7 +76,7 @@ Furnace and then put together to create the Straw
      [Leaves]
 
 
-### Gneiss:
+### Gneiss
 High grade metamorphic rock formed from Schist, very
 common, and used in construction. It sometimes brakes in
 Gneiss Rubble when being dug.
@@ -85,13 +85,13 @@ Gneiss Rubble when being dug.
      [Schist]
 
 
-### Gneiss Rubble:
+### Gneiss Rubble
 Cobble version of the gneiss.
   
      From dig gneiss
 
 
-### Mud:
+### Mud
 Mixture of water and some combination of soil, silt, and
 clay. Used for build houses, specially in desert regions.
 It brakes in 4 Mud Lumps when dug.
@@ -105,7 +105,7 @@ It brakes in 4 Mud Lumps when dug.
      [Mud Lump] [Mud Lump]
 
 
-### Old Red Sandstone:
+### Old Red Sandstone
 A light red sandstone, in fact it's
 sandstone with iron that gives it this color.
 
@@ -117,7 +117,7 @@ sandstone with iron that gives it this color.
      [Old Red Sandstone Rubble]
 
 
-### Old Red Sandstone Rubble:
+### Old Red Sandstone Rubble
 Cobbles of Old Red Sandstone.
   
      CRAFT -> 4
@@ -125,7 +125,7 @@ Cobbles of Old Red Sandstone.
      [Iron Lump] [Sandstone]
 
 
-### Reinforced Cobble:
+### Reinforced Cobble
 Brick with crossed wooden.
   
      CRAFT -> 1
@@ -134,14 +134,14 @@ Brick with crossed wooden.
      [Stick] [] [Stick]
 
 
-### Schist:
+### Schist
 Medium grade metamorphic rock from Slate.
   
      COOKING
      [Slate]
 
 
-### Silt:
+### Silt
 Granular material of a size somewhere between sand and clay.
 It brakes in 4 Silt Lumps.
 	 
@@ -150,7 +150,7 @@ It brakes in 4 Silt Lumps.
      [Silt Lump] [Silt Lump]
 
 
-### Slate:
+### Slate
 Fine-grained, foliated, homogeneous metamorphic rock
 derived from an original shale-type sedimentary rock through
 low-grade regional metamorphism. It is used to build roof.
@@ -162,13 +162,13 @@ low-grade regional metamorphism. It is used to build roof.
      [Slate Cobble]
 
  
-### Slate Rubble:
+### Slate Rubble
 Cobble obtained from Slate
 
      From dig Slate
 
 
-### Slate Tile:
+### Slate Tile
 Nice blue slate tiles for roofs. They has been used
 as building traditional building material in zones where
 slate is easy to find.
@@ -179,7 +179,7 @@ Note: It has stairs and slabs.
      [Slate Rubble] [Slate Rubble]
 
 
-### Straw Bale:
+### Straw Bale
  A decoration item, looks great for a farm or a 
  country side house.
 	 
@@ -188,7 +188,7 @@ Note: It has stairs and slabs.
      [Straw] [Straw]
  
 
-### Desert Stone:
+### Desert Stone
  Just the default block, it can be obtained now
  from Desert Sand. The idea is that Desert Sand is stonier
  than regular Sand, so it takes less to create a Desert
@@ -202,7 +202,7 @@ Note: It has stairs and slabs.
 ##FURNITURE NODES
 Just started so they are few ones
 
-### Box:
+### Box
 A more smaller container than the Chest, but it requires
 less wood. As cheep as 4 woods and have 16 slots. The craft
 is a little weird but I think it makes sense and avoids
@@ -214,7 +214,7 @@ building_blocks.
      [] [] []
      [Wood] [] [Wood]
 
-### Chain:
+### Chain
 Climbable chain.
   
      CRAFT -> 2
@@ -223,7 +223,7 @@ Climbable chain.
      [Steel Ingot]
 
 
-### Iron Bars:
+### Iron Bars
  Alternative window for the Glass.
   
      CRAFT -> 3
@@ -232,7 +232,7 @@ Climbable chain.
      [Iron Stick] [] [Iron Stick]
 
 
-###Iron Grille:
+### Iron Grille
  Alternative window for the Glass.
   
      CRAFT -> 3
@@ -241,7 +241,7 @@ Climbable chain.
      []          [Iron Bars]      []
 
 
-###Wood Bars:
+### Wood Bars
 Alternative window for the Glass.
   
      CRAFT -> 3
@@ -250,7 +250,7 @@ Alternative window for the Glass.
      [Stick] [] [Stick]
 
 
-###Wood Frame:
+### Wood Frame
 Alternative window for the Glass.
   
      CRAFT -> 1
@@ -259,7 +259,7 @@ Alternative window for the Glass.
      [Stick] [Stick]  [Stick]
 
 
-### Medieval Glass:
+### Medieval Glass
 A good looking glass, with small tiles
   
      CRAFT -> 8
@@ -272,7 +272,7 @@ A good looking glass, with small tiles
      [Medieval Glow Glass]
 
 
-### Medieval Glow Glass:
+### Medieval Glow Glass
 A good looking glass, with small tiles which are glowing by itself
   
      CRAFT -> 8
