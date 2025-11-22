@@ -72,8 +72,8 @@ Leaves are not useful so I thought to turn them into Straw, ok
 it is not the same, but well, why not? Just dry them in a
 Furnace and then put together to create the Straw
 
-     COOKING
-     [Leaves]
+     CRAFT -> 2
+     [Leaves] [Leaves]
 
 
 ### Gneiss
